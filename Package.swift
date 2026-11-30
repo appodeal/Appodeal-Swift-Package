@@ -52,18 +52,18 @@ let package = Package(
         // Prebuilt binaries
         .binaryTarget(
             name: "Appodeal",
-            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/Appodeal/4.4.2/Appodeal.xcframework.zip",
-            checksum: "f1f4c44082c147b6ed4f4cd7fd58e7ef42a89bbf5d887f6bcda627abc71c59c6"
+            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/Appodeal/4.4.3/Appodeal.xcframework.zip",
+            checksum: "fee224e712f990019d55c45e852c3179b3027f7606348b37997912c3f22dfae0"
         ),
         .binaryTarget(
             name: "AppodealMediationCore",
-            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/Appodeal/4.4.2/AppodealMediationCore.xcframework.zip",
-            checksum: "c839a14173dd178f5cd7ba474d2f0638ba75f3720a4d0107fc8d226e1eb96a2d"
+            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/Appodeal/4.4.3/AppodealMediationCore.xcframework.zip",
+            checksum: "861e2537164a57a6ffad5492f0d8f35069fce674a8b1737858f93cbe1a0cea6f"
         ),
         .binaryTarget(
             name: "StackConsentManager",
-            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/Appodeal/4.4.2/StackConsentManager.xcframework.zip",
-            checksum: "049ce92f3bdc997c007117238bcc533253cf8554f3694917dbc954fbf95f7288"
+            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/Appodeal/4.4.3/StackConsentManager.xcframework.zip",
+            checksum: "495ca8a68774155d8826a93ff32304e7ebe3f8330b143380db4ae4245d9c445f"
         ),
     ]
 )
